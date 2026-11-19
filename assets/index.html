@@ -2,54 +2,242 @@
 <html>
 	<head>
 		<meta charset="utf-8" />
-		<meta http-equiv="Content-type" content="text/html; charset=utf-8" />
+
+		<meta http-equiv="Cache-Control" content="no-store,no-cache,no-transform">
+		<meta http-equiv="Content-Script-Type" content="text/javascript">
+		<meta http-equiv="Content-Style-Type" content="text/css">
+		<meta http-equiv="Content-type" content="text/html; charset=UTF-8">
+		<meta http-equiv="Expires" content="Thu, 01 Jan 1970 00:00:00 GMT">
+		<meta http-equiv="Pragma" content="no-cache">
+		<meta name="author" content="Lumiere Co., Ltd.">
+		<meta name="format-detection" content="telephone=no, email=no, address=no">
+		<meta name="theme-color" content="#284BEC">
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
-		<title>Domain for non-web use</title>
+
+		<meta name="apple-mobile-web-app-capable" content="yes">
+		<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+		<meta name="apple-mobile-web-app-title" content="Sun Face">
+
+		<link rel="icon" href="./icons/icon.png" />
+		<link rel="apple-touch-icon" href="./icons/icon.jpg">
+
+		<meta property="og:description" content="阿佐ヶ谷のスナック「Sun Face」">
+		<meta property="og:image" content="https://bel-air1998.com/icons/ogp.jpg">
+		<meta property="og:site_name" content="阿佐ヶ谷のスナック「Sun Face」">
+		<meta property="og:title" content="阿佐ヶ谷のスナック「Sun Face」">
+		<meta property="og:type" content="website">
+		<meta property="og:url" content="https://bel-air1998.com/?r=ogp">
+
+		<title>阿佐ヶ谷のスナック「Sun Face」</title>
 
 		<style type="text/css">
-			html {
-				color-scheme: light dark;
-				background: #eee;
-				background: light-dark(#eee, #222);
+			html, body {
 				margin: 0;
 				padding: 0;
-				font: 16px/1.6 system-ui, sans-serif;
+				color-scheme: light dark;
+				background: light-dark(#eee,#222);
 			}
 
-			div {
-				width: 600px;
-				margin: 5em auto;
-				padding: 2em;
-				background: #fdfdff;
-				background: light-dark(#fdfdff, #333);
-				border-radius: 0.5em;
-				box-shadow: 2px 3px 7px 2px rgba(0, 0, 0, 0.02);
+			body {
+				max-width: 960px;
+				margin: 0 auto;
 			}
 
-			p {
-				opacity: 0.6;
-			}
-
-			a:link,
-			a:visited {
-				color: #38488f;
+			a, a:visited {
+				color: #284BEC;
 				text-decoration: none;
 			}
 
-			@media (max-width: 700px) {
-				div {
-					margin: 0 auto;
-					width: auto;
+			a img {
+				border: none;
+				outline: none;
+			}
+
+			img {
+				max-width: 100%;
+			}
+
+			header {
+				background-image: linear-gradient(#00000080, #00000080), url("./shop/main.jpeg");
+				background-repeat: no-repeat;
+				background-size: 100% auto;
+				background-position: center center;
+				width: 100%;
+				aspect-ratio: 2 / 1;
+				position: relative;
+				max-height: 50vh;
+			}
+
+			header section {
+				padding: 0.5em;
+				color: #FFFFFF;
+			}
+
+			main {
+				padding: 0.25em;
+				padding-top: 1em;
+				width: 100%;
+			}
+
+			footer {
+				padding: 0.25em;
+				background-color: #424242;
+				color: #CDCDCD;
+			}
+
+			footer a, footer a:visited {
+				color: #CDCDCD;
+			}
+
+			fieldset {
+				min-width: 0;
+				margin-bottom: 1em;
+				border: 1px solid #A0A0A0;
+			}
+
+			fieldset article {
+				display: flex;
+				width: 100%;
+				height: 480px;
+				max-height: 100vh;
+				overflow-x: auto;
+				overflow-y: hidden;
+			}
+
+			fieldset article img {
+				height: 100%;
+				width: auto;
+				max-width: 80vw;
+				margin-right: 1em;
+			}
+
+			fieldset iframe {
+				width: 100%;
+				max-height: 75vh;
+			}
+
+			legend {
+				font-weight: bold;
+				padding: 0 0.5em;
+			}
+
+			#title {
+				font-size: 32pt;
+				font-weight: bold;
+			}
+
+			#linkicon {
+				position: absolute;
+				right: 0;
+				bottom: 0;
+			}
+
+			#linkicon img {
+				padding: 0;
+				width: 40px;
+				margin-right: 20px;
+			}
+
+			#title a, #title a:visited {
+				color: #FFFFFF;
+				text-decoration: none;
+			}
+
+			@media (prefers-color-scheme: dark) {
+				a, a:visited {
+					color: #6B85FF;
 				}
 			}
 		</style>
 	</head>
 
 	<body>
-		<div>
-			<h1>bel-air1998.com</h1>
-			<p>No descriptions</p>
-			<p></p>
-		</div>
+		<header>
+			<section id="catchcopy">
+				阿佐ヶ谷駅北口から徒歩2分のスナック
+			</section>
+			<section id="title">
+				<a href="/">Sun Face</a>
+			</section>
+			<section id="linkicon">
+				<a href="https://line.me/R/ti/p/@577mtsji?oat_content=qr"><img src="./icons/LINE_Brand_icon.png"></a>
+				<a href="https://instagram.com/sunface.asagaya"><img src="./icons/Instagram_Glyph_Gradient_256.png"></a>
+			</section>
+		</header>
+		<main>
+
+			<fieldset>
+				<legend>お知らせ</legend>
+				初めての方も大歓迎！<br>
+				<br>
+				最新情報は<a href="https://instagram.com/sunface.asagaya">instagram</a>にて!<br>
+				ご予約・貸切のお問い合わせは<a href="https://line.me/R/ti/p/@577mtsji?oat_content=qr">LINE</a>からも可能です<br>
+			</fieldset>
+
+			<fieldset>
+				<legend>料金システム・メニュー</legend>
+				チャージ(席料): 3000円 (カラオケ代込み)<br>
+				<br>
+				メニューを表示する<br>
+			</fieldset>
+
+			<fieldset>
+				<legend>営業時間</legend>
+				営業日: 火・水・木・金<br>
+				※祝日および貸切日を除く<br>
+				<br>
+				営業時間: 19時～23時<br>
+			</fieldset>
+
+			<fieldset>
+				<legend>住所</legend>
+				166-0001
+				杉並区阿佐ヶ谷北2-12-5 橋爪ビル 1階
+			</fieldset>
+
+			<fieldset>
+				<legend>電話番号</legend>
+				<a href="tel:0353566762">03-5356-6762</a>
+			</fieldset>
+
+			<fieldset>
+				<legend>お支払方法</legend>
+				現金のみ<br>
+				<br>
+				<font color="#969696">
+				↓近日導入予定↓<br>
+				<ul>
+					<li>クレジットカード (Visa / Master / Amex)</li>
+					<li>コード決済 (PayPay, au PAY, d払い, Alipay+, 支付宝, 微信支付)</li>
+					<li>電子マネー (交通系)</ilil>
+				</ul>
+				</font>
+			</fieldset>
+
+			<fieldset>
+				<legend>店舗写真 (横にスワイプできます)</legend>
+				<article>
+					<img loading="lazy" src="./shop/entrance.jpeg">
+					<img loading="lazy" src="./shop/interior_1.jpeg">
+					<img loading="lazy" src="./shop/interior_2.jpeg">
+					<img loading="lazy" src="./shop/interior_3.jpeg">
+					<img loading="lazy" src="./shop/interior_4.jpeg">
+					<img loading="lazy" src="./shop/night_party.jpeg">
+				</article>
+			</fieldset>
+
+			<fieldset>
+				<legend>アクセス</legend>
+				JR中央線「阿佐ヶ谷駅」北口から徒歩2分<br>
+				<br>
+				地図<br>
+				<iframe width="425" height="350" xsrc="https://www.openstreetmap.org/export/embed?bbox=139.63391706347466%2C35.70476131387285%2C139.63549420237544%2C35.70548551143767&amp;layer=transportmap&amp;marker=35.7051234134776%2C139.63470563292503" style="border: 1px solid black"></iframe><br />
+			</fieldset>
+		</main>
+		<footer>
+			&copy;2026 Sun Face by <a href="https://lumiere-tokyo.co.jp/">Lumiere Co., Ltd</a><br>
+			Development by examples.net<br>
+		</footer>
 	</body>
+
 </html>
